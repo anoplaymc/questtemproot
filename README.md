@@ -4,6 +4,8 @@
 On the homepage of this project, click "Code" and save ZIP File
 
 Then, extract files to folder on your pc, it will download android SDK platform tools (adb) and files for root/uninstalling it!
+
+Then you need to download tiramisu.apk from "releases" on this project and move it to your cloned project folder
 ### Second step: run the bat file
 Run file "install_root.bat" or "uninstall_root.bat"
 
